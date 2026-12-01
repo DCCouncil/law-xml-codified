@@ -21,11 +21,11 @@
     </redirects>
     <build xmlns:cache="https://code.dccouncil.us/schemas/cache" xmlns:citations="https://code.dccouncil.us/schemas/citations" xmlns:macro="https://code.dccouncil.us/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
       <repositories>
-        <repository name="DCCouncil/law-xml" commit="908fea9ab387d994bc46893263732f65461d2d08"/>
+        <repository name="DCCouncil/law-xml" commit="533ed6886ebf32ae7d604a17b3a167cd679ca7a0"/>
       </repositories>
       <platform version="2.23.2" reproducible="true"/>
-      <build-date>2026-11-21</build-date>
-      <codified-date>2026-11-21</codified-date>
+      <build-date>2026-11-30</build-date>
+      <codified-date>2026-11-30</codified-date>
       <publication>publication/2026-05-23</publication>
     </build>
   </meta>
