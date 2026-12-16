@@ -7,6 +7,10 @@
     <num undesignated="true">(a)</num>
     <para>
       <num>(1)</num>
+      <text>"Alkaline hydrolysis" shall have the same meaning as provided in <cite path="§3-402|(1A)">§ 3-402(1A)</cite>.</text>
+    </para>
+    <para>
+      <num>(1A)</num>
       <text>"Amendment" means a change to a certification item on a vital record after a vital record has been filed.</text>
     </para>
     <para>
@@ -123,7 +127,7 @@
     </para>
     <para>
       <num>(30)</num>
-      <text>"Human remains" means a dead body, or any part of the body of a deceased human being. The term "human remains" shall not include human ashes recovered after cremation.</text>
+      <text>"Human remains" means a dead body, or any part of the body of a deceased human being. The term "human remains" shall not include the product of cremation or alkaline hydrolysis.</text>
     </para>
     <para>
       <num>(31)</num>
@@ -201,9 +205,9 @@
       <num>(49)</num>
       <text>"Reportable vital event" means a live birth, death, fetal death, or induced termination of pregnancy.</text>
     </para>
-    <para>
+    <para placeholder="Repealed">
       <num>(50)</num>
-      <text>"Resomation" means a process for the disposal of human remains that produces less carbon dioxide and pollutants than cremation.</text>
+      <text>Repealed.</text>
     </para>
     <para>
       <num>(51)</num>
@@ -245,5 +249,9 @@
   <annotations>
     <annotation app="2018-10-30" doc="D.C. Law 22-164" eff="2018-10-30" path="" target-path="7" type="History" display="false"/>
     <annotation app="2018-10-30" doc="D.C. Law 22-164" eff="2018-10-30" path="§101" target-path="7|2A" type="History"/>
+    <annotation app="2026-12-05" doc="D.C. Law 26-194" eff="2026-12-05" path="§[2a]|(a)|(2)" target-path="§7-231.01|(a)" type="History"/>
+    <annotation app="2026-12-05" doc="D.C. Law 26-194" eff="2026-12-05" path="§[2a]|(a)|(1)" target-path="§7-231.01|(1)|num" type="History"/>
+    <annotation app="2026-12-05" doc="D.C. Law 26-194" eff="2026-12-05" path="§[2a]|(a)|(3)" target-path="§7-231.01|(30)" type="History"/>
+    <annotation app="2026-12-05" doc="D.C. Law 26-194" eff="2026-12-05" path="§[2a]|(a)|(4)" target-path="§7-231.01|(50)" type="History"/>
   </annotations>
 </section>

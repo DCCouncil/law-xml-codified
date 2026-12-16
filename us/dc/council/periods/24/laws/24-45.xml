@@ -12938,7 +12938,7 @@
             <para codify:path="text">
               <num>(A)</num>
               <text>The lead-in language is amended by striking the number "60" and inserting the number "75" in its place.</text>
-              <codify:find-replace count="1" codified:doc="D.C. Code" codified:path="§50-2201.02|(6A)|(A)">
+              <codify:find-replace count="1" codified:doc="D.C. Code" codified:path="§50-2201.02|(6B)|(A)">
                 <find>60</find>
                 <replace>75</replace>
               </codify:find-replace>
@@ -12946,7 +12946,7 @@
             <para codify:path="(iv)">
               <num>(B)</num>
               <text>Sub-subparagraph (iv) is amended striking the number "48" and inserting the number "55" in its place.</text>
-              <codify:find-replace count="1" codified:doc="D.C. Code" codified:path="§50-2201.02|(6A)|(A)|(iv)">
+              <codify:find-replace count="1" codified:doc="D.C. Code" codified:path="§50-2201.02|(6B)|(A)">
                 <find>48</find>
                 <replace>55</replace>
               </codify:find-replace>

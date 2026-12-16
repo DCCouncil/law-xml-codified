@@ -61,25 +61,29 @@
   </para>
   <para>
     <num>(6A)</num>
+    <text>Electric bicycle" means a vehicle with:</text>
     <para>
       <num>(A)</num>
-      <text>"Electric mobility device" means a device weighing less than 75 pounds that:</text>
-      <para>
-        <num>(i)</num>
-        <text>Has an electric motor;</text>
-      </para>
-      <para>
-        <num>(ii)</num>
-        <text>Is solely powered by the electric motor or human power;</text>
-      </para>
-      <para>
-        <num>(iii)</num>
-        <text>Is designed to transport only one person in a standing or seated position, where the rider is not enclosed; and</text>
-      </para>
-      <para>
-        <num>(iv)</num>
-        <text>Is no greater than 24 inches wide and 55 inches long.</text>
-      </para>
+      <text>A post-mounted seat or saddle;</text>
+    </para>
+    <para>
+      <num>(B)</num>
+      <text>Two or 3 wheels that are in contact with the ground;</text>
+    </para>
+    <para>
+      <num>(C)</num>
+      <text>Fully operative pedals for human propulsion; and</text>
+    </para>
+    <para>
+      <num>(D)</num>
+      <text>One or more electric motors to either assist the rider when pedaling or provide motive power to the wheels when the rider is not pedaling.</text>
+    </para>
+  </para>
+  <para>
+    <num>(6B)</num>
+    <para>
+      <num>(A)</num>
+      <text>"Electric mobility device" means a mobility device with a rechargeable electric drive train that propels the rider, and which may be provided with a handle for grasping while riding, regardless of whether the device is self-balancing or if the rider may or may not be seated.</text>
     </para>
     <para>
       <num>(B)</num>
@@ -108,7 +112,14 @@
   </para>
   <para>
     <num>(11)</num>
-    <text>“Motor vehicle” means all vehicles propelled by internal-combustion engines, electricity, or steam. The term “motor vehicle” shall not include traction engines, road rollers, vehicles propelled only upon rails or tracks, electric mobility devices, personal mobility devices, motorized bicycles or a battery-operated wheelchair when operated by a person with a disability.</text>
+    <para>
+      <num>(A)</num>
+      <text>"Motor vehicle" means any vehicle propelled by internal combustion engines, electricity, or steam.</text>
+    </para>
+    <para>
+      <num>(B)</num>
+      <text>The term "motor vehicle" shall not include motorized bicycles, traction engines, road rollers, vehicles propelled only upon rails or tracks, electric mobility devices, personal mobility devices, and a battery-operated wheelchair when operated by a person with a disability.</text>
+    </para>
   </para>
   <para>
     <num>(11A)</num>
@@ -318,5 +329,11 @@
     <annotation app="2024-04-20" doc="D.C. Law 25-161" eff="2024-04-20" path="§4|(a)" target-path="§4|(a)" type="History"/>
     <annotation app="2024-04-20" doc="D.C. Law 25-161" eff="2024-04-20" path="§4|(a)|(3)" target-path="§50-2201.02|(15)" type="History"/>
     <annotation app="2024-04-20" doc="D.C. Law 25-161" eff="2024-04-20" path="§4|(a)|(1)" target-path="§50-2201.02" type="History"/>
+    <annotation app="2026-12-05" doc="D.C. Law 26-192" eff="2026-12-05" path="§3|(b)" target-path="§50-2201.02" type="History"/>
+    <annotation app="2026-12-05" doc="D.C. Law 26-192" eff="2026-12-05" path="§3|(a)" target-path="§50-2201.02|(6A)|num" type="History"/>
+    <annotation app="2026-12-05" doc="D.C. Law 26-192" eff="2026-12-05" path="§3|(c)" target-path="§50-2201.02|(6B)|(A)" type="History"/>
+    <annotation app="2026-12-05" doc="D.C. Law 26-192" eff="2026-12-05" path="§3|(d)" target-path="§50-2201.02|(11)" type="History"/>
+    <annotation history="false" type="Emergency Legislation" doc="D.C. Act 26-495" path="§3" codified:display="Note" app="2026-12-07" eff="2026-12-07">For temporary (90 days) amendment of this section, see <cite doc="D.C. Act 26-495" path="§3">§ 3 of Micromobility Fire Safety Standards Emergency Amendment Act of 2026 (D.C. Act 26-495, Dec. 7, 2026, 0 DCR 0)</cite>.</annotation>
+    <annotation app="2026-12-07" doc="D.C. Act 26-495" eff="2026-12-07" path="§3" target-path="§50-2201.02" type="History" display="false"/>
   </annotations>
 </section>

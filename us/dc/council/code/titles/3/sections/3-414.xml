@@ -1,10 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<section xmlns="https://code.dccouncil.us/schemas/dc-library" xmlns:codified="https://code.dccouncil.us/schemas/codified" xmlns:codify="https://code.dccouncil.us/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude" containing-doc="D.C. Code">
+<section xmlns="https://code.dccouncil.us/schemas/dc-library" xmlns:codified="https://code.dccouncil.us/schemas/codified" xmlns:codify="https://code.dccouncil.us/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
   <num>3-414</num>
-  <heading>Services requiring direct supervision by funeral director.</heading>
-  <text>The handling, preparation, or embalming of human remains which carried infectious or contagious diseases must at all times be done by a licensed funeral director, or in the case of an apprentice funeral director, under the direct supervision of a licensed funeral director.</text>
+  <heading proof="needed">Services requiring direct supervision by an embalmer.</heading>
+  <text>The handling, preparation, or embalming of human remains shall at all times be done by a licensed embalmer, or in the case of an embalming apprentice, under the direct supervision of a licensed embalmer.</text>
   <annotations>
     <annotation doc="D.C. Law 5-84" type="History" path="§15">May 22, 1984, D.C. Law 5-84, § 15, 31 DCR 1815</annotation>
     <annotation type="Prior Codifications">1981 Ed., § 2-2814.</annotation>
+    <annotation app="2026-12-05" doc="D.C. Law 26-191" eff="2026-12-05" path="§2|(i)" target-path="§3-414" type="History"/>
   </annotations>
 </section>
